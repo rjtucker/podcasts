@@ -27,5 +27,16 @@
       <itunes:author>Rev. Jordan Senner</itunes:author>
       <itunes:duration>00:28:26</itunes:duration>
     </item>
+
+    <!-- June 14, 2020 -->
+    <item>
+      <title>He Will Carry You</title>
+      <link>https://yetanothersermon.host/_/sjv/sermons/19469/he-will-carry-you/</link>
+      <description><![CDATA[<p><strong>Speaker:</strong> Canon David Short | <strong>Series:</strong> Deuteronomy: God's New People in God's New Place | <strong>Scripture:</strong> Deuteronomy 33:26–29</p><p>Canon David Short preaches from Deuteronomy 33:26–29 in the final message of the series, showing how God's eternal strength upholds and carries His people.</p>]]></description>
+      <pubDate>Sun, 14 Jun 2020 10:30:00 -0700</pubDate>
+      <enclosure url="https://yetanothersermon.host/_/sjv/media/mp3/19629.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">sjv-19469-he-will-carry-you</guid>
+      <itunes:author>Canon David Short</itunes:author>
+    </item>
   </channel>
 </rss>
