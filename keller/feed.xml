@@ -51,5 +51,17 @@
       <itunes:author>Timothy Keller</itunes:author>
       <itunes:duration>00:40:17</itunes:duration>
     </item>
+
+    <!-- January 15, 1995 -->
+    <item>
+      <title>Christ Our Life</title>
+      <link>https://gospelinlife.com/sermon/christ-our-life/</link>
+      <description><![CDATA[<p><strong>Topic:</strong> Salvation | <strong>Scripture:</strong> Colossians 3:1–4 | <strong>SKU:</strong> IS 306</p><p>Sermon by Dr. Timothy Keller preached on January 15, 1995 from Colossians 3:1–4.</p>]]></description>
+      <pubDate>Sun, 15 Jan 1995 10:30:00 -0500</pubDate>
+      <enclosure url="https://s3.amazonaws.com/rpc-sermons/Christ_Our_Life.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">gil-keller-19950115-christ-our-life</guid>
+      <itunes:author>Timothy Keller</itunes:author>
+      <itunes:duration>00:32:46</itunes:duration>
+    </item>
   </channel>
 </rss>
