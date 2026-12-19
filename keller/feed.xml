@@ -9,9 +9,9 @@
     <description>Selected sermons and messages by Dr. Timothy Keller.</description>
     <language>en-us</language>
     <itunes:author>Timothy Keller</itunes:author>
-    <itunes:image href="https://rjtucker.github.io/podcasts/keller/artwork.jpg?v=2"/>
+    <itunes:image href="https://rjtucker.github.io/podcasts/keller/artwork.jpg"/>
     <image>
-      <url>https://rjtucker.github.io/podcasts/keller/artwork.jpg?v=2</url>
+      <url>https://rjtucker.github.io/podcasts/keller/artwork.jpg</url>
       <title>Tim Keller [RJT]</title>
       <link>https://gospelinlife.com</link>
     </image>
@@ -26,6 +26,18 @@
       <guid isPermaLink="false">gil-keller-20260209-how-to-handle-trouble</guid>
       <itunes:author>Timothy Keller</itunes:author>
       <itunes:duration>00:36:26</itunes:duration>
+    </item>
+
+    <!-- January 1, 2020 (Preached October 29, 1989) -->
+    <item>
+      <title>Finding our Identity in Christ (Part 1)</title>
+      <link>https://podcast.gospelinlife.com/e/finding-our-identity-in-christ-part-1/</link>
+      <description><![CDATA[<p><strong>Series:</strong> Growth in Christ, Part 1 | <strong>Scripture:</strong> Colossians 3:1–4 | <strong>Preached:</strong> October 29, 1989</p><p>Faith is finding your identity in Christ. But how do you do that? What we’re going to do is look at what it means to live by faith.</p>]]></description>
+      <pubDate>Wed, 01 Jan 2020 06:00:00 -0500</pubDate>
+      <enclosure url="https://mcdn.podbean.com/mf/web/6479fy/200101_FindingOurIdentityInChrist_01.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">gil-keller-20200101-finding-our-identity-in-christ-part-1</guid>
+      <itunes:author>Timothy Keller</itunes:author>
+      <itunes:duration>00:40:17</itunes:duration>
     </item>
   </channel>
 </rss>
